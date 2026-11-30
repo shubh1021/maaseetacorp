@@ -5,6 +5,7 @@ import { Story } from "@/components/Story";
 import { Role } from "@/components/Role";
 import { Guidelines } from "@/components/Guidelines";
 import { ApplicationCTA } from "@/components/ApplicationCTA";
+import { FAQ } from "@/components/FAQ";
 import { Footer } from "@/components/Footer";
 
 export default function HomePage() {
@@ -17,6 +18,7 @@ export default function HomePage() {
         <Role />
         <Guidelines />
         <ApplicationCTA />
+        <FAQ />
       </main>
       <Footer />
     </LanguageProvider>
