@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Dawn Sky Gradient -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#190809"/>
+      <stop offset="32%" stop-color="#42191B"/>
+      <stop offset="62%" stop-color="#7A3D29"/>
+      <stop offset="85%" stop-color="#C89B54"/>
+      <stop offset="100%" stop-color="#F3E8D2"/>
+    </linearGradient>
+
+    <!-- Golden Sunrise Radial Glow -->
+    <radialGradient id="sunGlow" cx="62%" cy="54%" r="48%">
+      <stop offset="0%" stop-color="#FFF4DA" stop-opacity="0.95"/>
+      <stop offset="18%" stop-color="#E7C278" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#C27E3E" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#42191B" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Left Typography Readability Vignette -->
+    <linearGradient id="leftVignette" x1="0%" y1="0%" x2="65%" y2="0%">
+      <stop offset="0%" stop-color="#180708" stop-opacity="0.88"/>
+      <stop offset="55%" stop-color="#2A0F11" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#2A0F11" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Pond Water Reflection -->
+    <linearGradient id="pondGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5E3524" stop-opacity="0.92"/>
+      <stop offset="35%" stop-color="#381A18" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#1A090A" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Sun Reflection on Water -->
+    <linearGradient id="waterShimmer" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F3E8D2" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#D7B46B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#42191B" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Sandstone Palace Layer 1 (Far) -->
+    <linearGradient id="palaceFar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8C583A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#42191B" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <!-- Sandstone Palace Layer 2 (Mid) -->
+    <linearGradient id="palaceMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#562822"/>
+      <stop offset="100%" stop-color="#281111"/>
+    </linearGradient>
+
+    <!-- Maa Seeta Saree Gold-Burgundy Drape -->
+    <linearGradient id="sareeDrape" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6E2426"/>
+      <stop offset="45%" stop-color="#42191B"/>
+      <stop offset="100%" stop-color="#260C0E"/>
+    </linearGradient>
+
+    <linearGradient id="goldRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3E8D2"/>
+      <stop offset="50%" stop-color="#D7B46B"/>
+      <stop offset="100%" stop-color="#9B7432"/>
+    </linearGradient>
+
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="mistBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <!-- Sky Base -->
+  <rect width="1920" height="1080" fill="url(#skyGrad)"/>
+  <rect width="1920" height="1080" fill="url(#sunGlow)"/>
+
+  <!-- Sun Orb -->
+  <circle cx="1190" cy="575" r="105" fill="#FFF3D6" opacity="0.88" filter="url(#softBlur)"/>
+  <circle cx="1190" cy="575" r="72" fill="#FFF9EA" opacity="0.95"/>
+
+  <!-- Volumetric Sun Rays -->
+  <g opacity="0.16" fill="#F3E8D2">
+    <polygon points="1190,575 420,120 580,40"/>
+    <polygon points="1190,575 760,0 920,0"/>
+    <polygon points="1190,575 1320,0 1490,0"/>
+    <polygon points="1190,575 1780,80 1920,210"/>
+  </g>
+
+  <!-- Distant Mithila Hills & Mist -->
+  <path d="M0,620 Q340,560 680,605 T1360,590 T1920,615 L1920,760 L0,760 Z" fill="#633228" opacity="0.45"/>
+  <ellipse cx="960" cy="650" rx="980" ry="70" fill="#E8CFA0" opacity="0.16" filter="url(#mistBlur)"/>
+
+  <!-- Far Ancient Mithila Temple & Palace Silhouette -->
+  <g fill="url(#palaceFar)" opacity="0.85">
+    <!-- Central Temple Shikhara -->
+    <path d="M890,650 L910,470 Q940,380 960,340 Q980,380 1010,470 L1030,650 Z"/>
+    <rect x="956" y="316" width="8" height="28"/>
+    <circle cx="960" cy="312" r="7" fill="#D7B46B" opacity="0.8"/>
+    <!-- Flanking Domes & Chhatris -->
+    <path d="M720,650 L720,540 Q760,485 800,540 L800,650 Z"/>
+    <path d="M820,650 L820,515 Q850,475 880,515 L880,650 Z"/>
+    <path d="M1045,650 L1045,515 Q1075,475 1105,515 L1105,650 Z"/>
+    <path d="M1130,650 L1130,545 Q1170,490 1210,545 L1210,650 Z"/>
+    <!-- Palace Ramparts -->
+    <rect x="520" y="590" width="820" height="75"/>
+    <path d="M560,590 L560,545 L585,525 L610,545 L610,590 Z"/>
+    <path d="M1260,590 L1260,540 L1285,518 L1310,540 L1310,590 Z"/>
+  </g>
+
+  <!-- Midground Mithila Sandstone Colonnade & Temple Pavilion (Right & Left Framing) -->
+  <g fill="url(#palaceMid)">
+    <!-- Left Palace Wing -->
+    <rect x="0" y="420" width="310" height="320"/>
+    <path d="M0,420 L310,420 L280,370 L30,370 Z" fill="#42191B"/>
+    <!-- Cusped Arches Left -->
+    <path d="M55,740 L55,540 Q95,485 135,540 L135,740 Z" fill="#2A1110"/>
+    <path d="M165,740 L165,540 Q205,485 245,540 L245,740 Z" fill="#2A1110"/>
+    <!-- Right Palace Pavilion & Terrace -->
+    <rect x="1360" y="340" width="560" height="400"/>
+    <path d="M1340,340 L1920,340 L1920,275 L1395,275 Z" fill="#3B1618"/>
+    <!-- Ornate Pavilion Dome -->
+    <path d="M1500,275 Q1620,175 1740,275 Z" fill="#42191B"/>
+    <rect x="1616" y="160" width="8" height="36" fill="#D7B46B"/>
+    <circle cx="1620" cy="155" r="8" fill="#D7B46B"/>
+    <!-- Pavilion Pillars -->
+    <rect x="1395" y="340" width="24" height="400" fill="#4C221E"/>
+    <rect x="1555" y="340" width="22" height="400" fill="#4C221E"/>
+    <rect x="1760" y="340" width="24" height="400" fill="#4C221E"/>
+    <!-- Warm Golden Arch Interior -->
+    <path d="M1425,740 L1425,450 Q1490,380 1550,450 L1550,740 Z" fill="#6F3E28" opacity="0.55"/>
+    <path d="M1582,740 L1582,450 Q1670,370 1756,450 L1756,740 Z" fill="#8C5332" opacity="0.45"/>
+  </g>
+
+  <!-- Balustrade & Stone Terrace -->
+  <rect x="1280" y="715" width="640" height="35" fill="#38251D"/>
+  <rect x="1280" y="712" width="640" height="4" fill="#D7B46B" opacity="0.5"/>
+
+  <!-- Left Readability Gradient -->
+  <rect width="1920" height="750" fill="url(#leftVignette)"/>
+
+  <!-- Lotus Pond Foreground -->
+  <rect x="0" y="745" width="1920" height="335" fill="url(#pondGrad)"/>
+  <!-- Golden Sun Shimmer on Water -->
+  <ellipse cx="1190" cy="830" rx="220" ry="18" fill="url(#waterShimmer)"/>
+  <ellipse cx="1190" cy="885" rx="170" ry="12" fill="url(#waterShimmer)" opacity="0.7"/>
+  <ellipse cx="1190" cy="940" rx="120" ry="9" fill="url(#waterShimmer)" opacity="0.5"/>
+  <ellipse cx="1190" cy="995" rx="75" ry="6" fill="url(#waterShimmer)" opacity="0.35"/>
+
+  <!-- Pond Ripples -->
+  <g stroke="#D7B46B" stroke-width="1" opacity="0.18" fill="none">
+    <ellipse cx="420" cy="870" rx="140" ry="12"/>
+    <ellipse cx="860" cy="940" rx="180" ry="14"/>
+    <ellipse cx="1520" cy="910" rx="160" ry="13"/>
+    <ellipse cx="640" cy="1010" rx="210" ry="16"/>
+  </g>
+
+  <!-- Lotus Pads & Blossoms in Foreground -->
+  <g>
+    <!-- Pad 1 -->
+    <ellipse cx="320" cy="935" rx="68" ry="18" fill="#2A3A28" opacity="0.88"/>
+    <ellipse cx="410" cy="965" rx="52" ry="14" fill="#223020" opacity="0.9"/>
+    <!-- Lotus Blossom 1 -->
+    <g transform="translate(365,922)">
+      <path d="M0,0 C-14,-22 -6,-42 0,-48 C6,-42 14,-22 0,0 Z" fill="#F3E8D2"/>
+      <path d="M0,0 C-26,-16 -24,-34 -14,-40 C-8,-28 -4,-12 0,0 Z" fill="#E8B8A8"/>
+      <path d="M0,0 C26,-16 24,-34 14,-40 C8,-28 4,-12 0,0 Z" fill="#E8B8A8"/>
+      <path d="M0,0 C-34,-6 -34,-20 -24,-24 C-14,-16 -6,-6 0,0 Z" fill="#C97B74"/>
+      <path d="M0,0 C34,-6 34,-20 24,-24 C14,-16 6,-6 0,0 Z" fill="#C97B74"/>
+    </g>
+
+    <!-- Pad 2 -->
+    <ellipse cx="780" cy="985" rx="75" ry="19" fill="#233121" opacity="0.9"/>
+    <g transform="translate(765,972) scale(1.15)">
+      <path d="M0,0 C-14,-22 -6,-42 0,-48 C6,-42 14,-22 0,0 Z" fill="#F3E8D2"/>
+      <path d="M0,0 C-26,-16 -24,-34 -14,-40 C-8,-28 -4,-12 0,0 Z" fill="#E5B0A0"/>
+      <path d="M0,0 C26,-16 24,-34 14,-40 C8,-28 4,-12 0,0 Z" fill="#E5B0A0"/>
+    </g>
+
+    <!-- Pad 3 (Right) -->
+    <ellipse cx="1460" cy="975" rx="80" ry="20" fill="#233121" opacity="0.9"/>
+    <ellipse cx="1570" cy="1005" rx="58" ry="15" fill="#1C271B" opacity="0.92"/>
+    <g transform="translate(1505,962) scale(1.2)">
+      <path d="M0,0 C-14,-22 -6,-42 0,-48 C6,-42 14,-22 0,0 Z" fill="#F3E8D2"/>
+      <path d="M0,0 C-26,-16 -24,-34 -14,-40 C-8,-28 -4,-12 0,0 Z" fill="#E8B8A8"/>
+      <path d="M0,0 C26,-16 24,-34 14,-40 C8,-28 4,-12 0,0 Z" fill="#E8B8A8"/>
+    </g>
+  </g>
+
+  <!-- Flowering Vines & Trees Framing Upper Corners -->
+  <g opacity="0.88">
+    <!-- Top Right Hanging Vines -->
+    <path d="M1920,0 C1820,120 1760,260 1780,410" stroke="#241610" stroke-width="6" fill="none"/>
+    <path d="M1840,0 C1760,90 1710,200 1715,320" stroke="#2D1B14" stroke-width="4" fill="none"/>
+    <path d="M1740,0 C1680,75 1645,155 1650,245" stroke="#2D1B14" stroke-width="3" fill="none"/>
+    <!-- Champa/Ashoka Blossoms -->
+    <g fill="#D7B46B" opacity="0.75">
+      <circle cx="1775" cy="240" r="6"/>
+      <circle cx="1790" cy="295" r="5"/>
+      <circle cx="1715" cy="195" r="6"/>
+      <circle cx="1725" cy="265" r="4.5"/>
+      <circle cx="1655" cy="150" r="5"/>
+    </g>
+    <g fill="#E8B8A8" opacity="0.7">
+      <circle cx="1765" cy="340" r="5"/>
+      <circle cx="1710" cy="300" r="4.5"/>
+      <circle cx="1648" cy="220" r="5"/>
+    </g>
+  </g>
+
+  <!-- Respectful Artistic Depiction of Maa Seeta (Right Third, Golden Rim Light) -->
+  <g transform="translate(1320, 315)">
+    <!-- Soft Golden Halo Behind Figure -->
+    <ellipse cx="145" cy="115" rx="95" ry="95" fill="#F3E8D2" opacity="0.16" filter="url(#softBlur)"/>
+    <!-- Graceful Head & Hair Silhouette -->
+    <path d="M128,92 C122,68 135,50 152,50 C168,50 180,66 175,90 C172,102 162,110 150,112 C138,110 131,102 128,92 Z" fill="#2A1111"/>
+    <!-- Delicate Gold Maang Tikka & Hair Ornament -->
+    <circle cx="139" cy="64" r="3" fill="#D7B46B"/>
+    <path d="M148,51 Q165,48 176,68" stroke="#D7B46B" stroke-width="2" fill="none"/>
+    <!-- Graceful Pallu / Veil & Saree Drape -->
+    <path d="M135,108 C110,130 85,195 72,295 C66,355 62,405 62,430 L235,430 C232,370 220,285 205,210 C192,155 178,120 155,108 Z" fill="url(#sareeDrape)"/>
+    <!-- Antique Gold Saree Border & Pallu Trim -->
+    <path d="M135,108 C110,130 85,195 72,295 C68,335 65,375 64,405" stroke="url(#goldRim)" stroke-width="5" fill="none" opacity="0.92"/>
+    <path d="M138,118 C158,165 182,250 198,350" stroke="#D7B46B" stroke-width="2.5" fill="none" opacity="0.72"/>
+    <path d="M98,215 Q148,245 198,225" stroke="#D7B46B" stroke-width="2" fill="none" opacity="0.6"/>
+    <!-- Subtle Golden Rim Highlight on Profile Facing Dawn -->
+    <path d="M128,88 C124,72 134,53 150,51" stroke="#F3E8D2" stroke-width="2.2" fill="none" opacity="0.85"/>
+    <!-- Poised Hands Holding a Single Lotus -->
+    <path d="M115,215 C96,225 84,240 88,252 C92,262 110,256 122,242" fill="#3A1816"/>
+    <g transform="translate(82,238) rotate(-18) scale(0.55)">
+      <path d="M0,0 C-10,-18 -4,-34 0,-40 C4,-34 10,-18 0,0 Z" fill="#F3E8D2"/>
+      <path d="M0,0 C-20,-12 -18,-28 -10,-32 C-6,-22 -3,-10 0,0 Z" fill="#E8B8A8"/>
+      <path d="M0,0 C20,-12 18,-28 10,-32 C6,-22 3,-10 0,0 Z" fill="#E8B8A8"/>
+    </g>
+  </g>
+
+  <!-- Subtle Bottom Atmospheric Mist -->
+  <rect x="0" y="990" width="1920" height="90" fill="url(#pondGrad)" opacity="0.5"/>
+</svg>

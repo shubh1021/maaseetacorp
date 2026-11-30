@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 900" width="1920" height="900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="ctaSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#220C0E"/>
+      <stop offset="45%" stop-color="#5C2820"/>
+      <stop offset="82%" stop-color="#D7B46B"/>
+      <stop offset="100%" stop-color="#F3E8D2"/>
+    </linearGradient>
+    <radialGradient id="ctaSun" cx="50%" cy="62%" r="42%">
+      <stop offset="0%" stop-color="#FFF8E6" stop-opacity="0.95"/>
+      <stop offset="30%" stop-color="#E7C278" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#42191B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="ctaBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+
+  <rect width="1920" height="900" fill="url(#ctaSky)"/>
+  <rect width="1920" height="900" fill="url(#ctaSun)"/>
+
+  <!-- Sun Sphere -->
+  <circle cx="960" cy="560" r="115" fill="#FFF7DF" opacity="0.85" filter="url(#ctaBlur)"/>
+  <circle cx="960" cy="560" r="78" fill="#FFFDF5" opacity="0.95"/>
+
+  <!-- River Horizon -->
+  <rect x="0" y="610" width="1920" height="290" fill="#2C1314" opacity="0.9"/>
+  <ellipse cx="960" cy="680" rx="340" ry="22" fill="#F3E8D2" opacity="0.45"/>
+  <ellipse cx="960" cy="740" rx="220" ry="14" fill="#D7B46B" opacity="0.35"/>
+
+  <!-- Monumental Ancient Temple Archway Framing the Center -->
+  <path d="M0,0 L1920,0 L1920,900 L0,900 Z M580,900 L580,430 Q580,185 960,115 Q1340,185 1340,430 L1340,900 Z" fill="#1F0B0D" fill-rule="evenodd" opacity="0.92"/>
+  <path d="M580,900 L580,430 Q580,185 960,115 Q1340,185 1340,430 L1340,900" stroke="#D7B46B" stroke-width="2.5" fill="none" opacity="0.6"/>
+</svg>
